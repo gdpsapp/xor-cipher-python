@@ -35,7 +35,7 @@ jobs:
         run: uv run changelogging preview > ${{ env.changelog }}
 
       - name: Upload changelog ${{ inputs.version }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: changelog
           path: ${{ env.changelog }}
@@ -95,7 +95,7 @@ jobs:
         run: uv build
 
       - name: Upload packages
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: packages
           path: dist
